@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T07:03:40+00:00",
+  "generated_at": "2026-12-21T17:06:27+00:00",
   "series": {
     "usdtry": {
-      "value": 51.417,
+      "value": 51.438,
       "unit": "TRY per USD",
       "source": "auto (frankfurter.dev)",
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
     },
     "wci": {
       "value": 2213,
